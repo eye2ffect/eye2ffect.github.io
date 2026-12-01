@@ -29,8 +29,8 @@ function initThemeToggle() {
       button.setAttribute('aria-pressed', String(isDark));
       button.setAttribute('aria-label', isDark ? '라이트 모드로 전환' : '다크 모드로 전환');
       button.innerHTML = isDark
-        ? '<i class="fas fa-sun" aria-hidden="true"></i><span class="theme-toggle-text">Theme</span>'
-        : '<i class="fas fa-moon" aria-hidden="true"></i><span class="theme-toggle-text">Theme</span>';
+        ? '<i class="fas fa-sun" aria-hidden="true"></i><span class="theme-toggle-text">라이트 모드</span>'
+        : '<i class="fas fa-moon" aria-hidden="true"></i><span class="theme-toggle-text">다크 모드</span>';
     });
   }
 
