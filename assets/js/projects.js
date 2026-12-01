@@ -80,10 +80,10 @@ var projects_data = [
 	{
 		image: 'assets/images/ray.webp',
 		link: 'https://github.com/eye2ffect/RayTracing_one_weekend',
-		title: 'CUDA 기반 레이트레이싱 렌더러',
+		title: '레이트레이싱 렌더러',
 		demo: false,
-		technologies: ['C++', 'CUDA', 'Ray Tracing'],
-		description: 'CUDA 병렬 처리와 메모리 최적화를 통해 렌더링 성능을 개선하고, 결과를 GitHub 레포지토리로 공유했습니다.',
+		technologies: ['C++', 'Ray Tracing'],
+		description: 'C++로 레이트레이싱을 구현해 광선의 경로를 추적하고 장면을 렌더링했습니다.',
 		categories: ['featured', 'Personal project'],
 		icon: 'fa-tv'
 	},
